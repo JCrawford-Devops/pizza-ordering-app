@@ -19,4 +19,12 @@ A mobile pizza ordering app built with **Kotlin + Jetpack Compose**. Users can b
 - `app/src/main/res/` → images, icons, themes
 
 ## Screenshots
-_Add screenshots here (recommended)._
+
+| Main Screen | Options |
+|---|---|
+| ![Main Screen](screenshots/OnlinePizzaMainScreen.png) | ![Options](screenshots/PizzaOrderOptions.png) |
+
+| Cart | Confirmation |
+|---|---|
+| ![Cart](screenshots/pizzaordercart.png) | ![Confirmation](screenshots/Pizzaorderconfirmation.png) |
+
